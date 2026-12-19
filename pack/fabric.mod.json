@@ -1,0 +1,16 @@
+{
+ "schemaVersion": 1,
+ "id": "drtcompanionmap",
+ "version": "0.1.0",
+ "name": "DRT Companion Map",
+ "description": "The world map of Dungeon Realms for DRT Companion: tiles, regions, chests, ponds, ores and spawns.",
+ "authors": ["theodorissirogiannis"],
+ "license": "All-Rights-Reserved",
+ "environment": "client",
+ "contact": {
+  "homepage": "https://modrinth.com/mod/drt-companion-map",
+  "issues": "https://github.com/theodorissirogiannis/drt-companion-public/issues"
+ },
+ "depends": {"drtcompanion":"*","minecraft":"~26.3"},
+ "icon": "assets/drtcompanionmap/icon.png"
+}

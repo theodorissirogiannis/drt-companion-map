@@ -1,0 +1,25 @@
+DRT Companion Map
+Copyright (c) 2025-2026 theodorissirogiannis
+
+Not an official Minecraft product. Not approved by or associated with Mojang
+or Microsoft.
+Not affiliated with or endorsed by Dungeon Realms.
+
+1. The map data (all rights reserved)
+
+pack/assets/drtcompanion/mappack/ holds the map tiles (images) and marker
+data of the Dungeon Realms server. It describes the server and is Dungeon
+Realms' content. It is included in this project with the permission of a
+Dungeon Realms administrator and is licensed to you for use with the mod
+DRT Companion only; no other right is granted, and it may not be reused or
+redistributed apart from this repository and the Modrinth download of the
+map. If Dungeon Realms asks for any of it to be removed, it will be removed.
+
+2. The icon
+
+pack/assets/drtcompanionmap/icon.png is this project's own icon.
+
+3. The scripts (MIT)
+
+build.py and verify.py are under the MIT licence (see LICENSE). pack.mcmeta
+and fabric.mod.json are the project's own metadata files.

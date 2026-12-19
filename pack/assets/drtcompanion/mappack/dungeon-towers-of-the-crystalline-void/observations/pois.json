@@ -1,0 +1,101 @@
+{
+ "version": 2,
+ "pois": [
+  {
+   "id": "1796245347504-5b705a06",
+   "name": "Wool Puzzle",
+   "note": "Use the wool to teleport and flick all the levers to open the gate",
+   "x": 228,
+   "y": 52,
+   "z": 509,
+   "created": 1796245347504
+  },
+  {"id":"1796245362088-0596e880","name":"Lever 1","x":217,"y":54,"z":528,"created":1796245362088},
+  {"id":"1796245406854-c76dd14b","name":"Lever 2","x":222,"y":76,"z":526,"created":1796245406854},
+  {"id":"1796245453494-8cc49d6d","name":"Lever 3","x":213,"y":76,"z":516,"created":1796245453494},
+  {"id":"1796245744236-5e4e5287","name":"Elytra Puzzles","x":211,"y":55,"z":326,"created":1796245744236},
+  {
+   "id": "1796245813341-1ac8fb2a",
+   "name": "Blue Puzzle",
+   "note": "Push the shulkers inside the holes to complete the puzzles and obtain a Key of Apathy",
+   "x": 70,
+   "y": 58,
+   "z": 74,
+   "created": 1796245813341
+  },
+  {
+   "id": "1796245999880-10a5f8a6",
+   "name": "Red Puzzle",
+   "note": "Watch in what sequence the pillars light in, after they stop hit them in the same order until the puzzle completes to obtain a Key of Apathy",
+   "x": 419,
+   "y": 100,
+   "z": 73,
+   "created": 1796245999880
+  },
+  {
+   "id": "1796246446984-01077297",
+   "name": "Lever Puzzle",
+   "note": "All levers must be facing down to open the door",
+   "x": 163,
+   "y": 53,
+   "z": 495,
+   "created": 1796246446984
+  },
+  {
+   "id": "1796247420897-efe8e9d3",
+   "name": "Green Puzzle",
+   "note": "Match the pattern on the screen to obtain a Key of Apathy",
+   "x": 321,
+   "y": 55,
+   "z": 661,
+   "created": 1796247420897
+  },
+  {
+   "id": "1796247713230-2d776133",
+   "name": "Harbringer of Chaos Mechanics",
+   "note": "The boss occasionally spawns Glacial Skeletons, if they aren't killed in time they explode and heal the health. Additionally portals glow that spawn minions, these have to be crossbowed down otherwise they keep spawning mobs",
+   "x": 213,
+   "y": 70,
+   "z": 141,
+   "created": 1796247713230
+  },
+  {
+   "id": "1796248077018-6bc7ab62",
+   "name": "Redstone Puzzle",
+   "note": "Flip the restone to pass the signal with the redstone repeaters from the observers into the beacon",
+   "x": 179,
+   "y": 53,
+   "z": 471,
+   "created": 1796248077018
+  },
+  {
+   "id": "1796248524412-b77f90ed",
+   "name": "End Crystal Puzzle",
+   "note": "Complete the push the block and redstone signal puzzles",
+   "x": 191,
+   "y": 76,
+   "z": 900,
+   "created": 1796248524412
+  },
+  {
+   "id": "1796248933809-413aee8f",
+   "name": "Harbringer of Carnage",
+   "note": "The boss spawns minion portals and has two more abilities, rotating swords which the person they are fixed on have to stand still to avoid being hit in the perimeter and lead slam where if hit from far away the boss jumps to a player",
+   "x": 500,
+   "y": 123,
+   "z": 901,
+   "created": 1796248933809
+  },
+  {
+   "id": "1796250771366-7ec63621",
+   "name": "Atzeil The Crystal King",
+   "note": "Has all the mechanics from all previous bosses plus crystal encapsulation, every 30 seconds a player is encased in a crystal that must be broken by other player other the players HP is syphoned",
+   "x": 551,
+   "y": 0,
+   "z": 494,
+   "created": 1796250771366
+  },
+  {"id":"1796290666744-e1d32e8c","name":"Void Watcher","x":202,"y":0,"z":495,"created":1796290666744}
+ ],
+ "deleted": []
+}

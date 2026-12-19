@@ -1,0 +1,24 @@
+{
+ "version": 2,
+ "pois": [
+  {
+   "id": "1796212578875-b394806d",
+   "name": "Final Boss Levers",
+   "note": "Pull one of the four levers surrounding the heel of the mainmast to spawn the boss, the boss will spawn minions as it loses health",
+   "x": 519,
+   "y": 82,
+   "z": -314,
+   "created": 1796212578875
+  },
+  {
+   "id": "1796212676450-845bce84",
+   "name": "Gate Lock",
+   "note": "Defeating the Mad Bandit Pyromancer drops Magical Dust which has to be used on the hopper to open the gate",
+   "x": 605,
+   "y": 58,
+   "z": -453,
+   "created": 1796212676450
+  }
+ ],
+ "deleted": []
+}

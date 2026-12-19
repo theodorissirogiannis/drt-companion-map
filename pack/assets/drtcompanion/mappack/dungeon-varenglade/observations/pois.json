@@ -1,0 +1,132 @@
+{
+ "version": 2,
+ "pois": [
+  {
+   "id": "1796219055478-f7a69e1c",
+   "name": "Mystical Keys",
+   "note": "Kill the warden to acquire the 4 Mystical Keys",
+   "x": 512,
+   "y": 39,
+   "z": 158,
+   "created": 1796219055478
+  },
+  {
+   "id": "1796219101102-6c2cc618",
+   "name": "Gate Lock 1",
+   "note": "Place a Mystical Key into the hopper to blast the walls of Varenglade",
+   "x": 535,
+   "y": 39,
+   "z": 135,
+   "created": 1796219101102
+  },
+  {
+   "id": "1796219114455-afc7b9d1",
+   "name": "Gate Lock 2",
+   "note": "Place a Mystical Key into the hopper to blast the walls of Varenglade",
+   "x": 535,
+   "y": 39,
+   "z": 180,
+   "created": 1796219114455
+  },
+  {
+   "id": "1796219120535-ce276afc",
+   "name": "Gate Lock 3",
+   "note": "Place a Mystical Key into the hopper to blast the walls of Varenglade",
+   "x": 489,
+   "y": 39,
+   "z": 181,
+   "created": 1796219120535
+  },
+  {
+   "id": "1796219126249-31383e32",
+   "name": "Gate Lock 4",
+   "note": "Place a Mystical Key into the hopper to blast the walls of Varenglade",
+   "x": 489,
+   "y": 39,
+   "z": 134,
+   "created": 1796219126249
+  },
+  {
+   "id": "1796219151629-0ad2d4fa",
+   "name": "Puzzle 1",
+   "note": "The answear is Ice",
+   "x": 225,
+   "y": 43,
+   "z": 132,
+   "created": 1796219151629
+  },
+  {
+   "id": "1796219176804-5815a0f0",
+   "name": "Puzzle 2",
+   "note": "The answear is 6",
+   "x": 233,
+   "y": 43,
+   "z": 132,
+   "created": 1796219176804
+  },
+  {
+   "id": "1796219191512-b178d49b",
+   "name": "Puzzle 3",
+   "note": "The answear is 4",
+   "x": 241,
+   "y": 43,
+   "z": 132,
+   "created": 1796219191512
+  },
+  {
+   "id": "1796219582817-76ea6cfd",
+   "name": "Priest Phase",
+   "note": "While the priest is alive he heals all mobs for 10% of their max health, when he dies he heals one last time all mobs for 30% of their max health",
+   "x": 102,
+   "y": 22,
+   "z": 150,
+   "created": 1796219582817
+  },
+  {
+   "id": "1796219630700-282dc29a",
+   "name": "Burick Phase 1",
+   "note": "Starting phase of Burick until he reaches 50% health",
+   "x": 118,
+   "y": 22,
+   "z": 150,
+   "created": 1796219630700
+  },
+  {
+   "id": "1796219680116-a7941652",
+   "name": "Burick Phase 2",
+   "note": "Burick becomes a ghost at 50% health and spawns minions, while they are alive he cannot be interacted with",
+   "x": 120,
+   "y": 22,
+   "z": 150,
+   "created": 1796219680116
+  },
+  {
+   "id": "1796219728784-c6c0c57c",
+   "name": "Burick Phase 3",
+   "note": "When he reaches 10% health he heals back to full health, when he reaches 50% health he switches phase",
+   "x": 122,
+   "y": 22,
+   "z": 150,
+   "created": 1796219728784
+  },
+  {
+   "id": "1796219890211-ffe53466",
+   "name": "Burick Phase 4",
+   "note": "Last transient phase, Burick becomes a ghost again and cannot be interacted with until all minions die",
+   "x": 124,
+   "y": 22,
+   "z": 150,
+   "created": 1796219890211
+  },
+  {
+   "id": "1796219956567-8a44cff7",
+   "name": "Burick Phase 5",
+   "note": "When burick reaches 10% health he gains 2x damage and 80% armor until he dies",
+   "x": 126,
+   "y": 22,
+   "z": 150,
+   "created": 1796219956567
+  }
+ ],
+ "deleted": ["1796219661052-a89e7eb9"]
+}

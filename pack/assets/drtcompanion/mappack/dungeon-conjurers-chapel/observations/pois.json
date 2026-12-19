@@ -1,0 +1,83 @@
+{
+ "version": 2,
+ "pois": [
+  {
+   "id": "1796213409683-19003131",
+   "name": "Button 1",
+   "note": "Press all the buttons to continue to the next chapel's gates",
+   "x": 250,
+   "y": 5,
+   "z": 113,
+   "created": 1796213409683
+  },
+  {"id":"1796213425712-6e28c081","name":"Button 2","x":236,"y":9,"z":135,"created":1796213425712},
+  {"id":"1796213450833-8cdd4521","name":"Button 3","x":285,"y":15,"z":113,"created":1796213450833},
+  {"id":"1796213491444-f43e8113","name":"Button 4","x":299,"y":23,"z":72,"created":1796213491444},
+  {"id":"1796213531294-a41223e8","name":"Button 5","x":330,"y":21,"z":138,"created":1796213531294},
+  {"id":"1796213557736-8458cda6","name":"Button 6","x":328,"y":14,"z":113,"created":1796213557736},
+  {
+   "id": "1796213813782-800cefdd",
+   "name": "Lock 1",
+   "note": "Kill all the mobs in the sanctuary to acquire the Crimson Sigil and feed it to the hopper",
+   "x": 96,
+   "y": 10,
+   "z": 66,
+   "created": 1796213813782
+  },
+  {
+   "id": "1796213819964-49bf3952",
+   "name": "Lock 2",
+   "note": "Kill all the mobs in the sanctuary to acquire the Human Skull and feed it to the hopper",
+   "x": 96,
+   "y": 10,
+   "z": 63,
+   "created": 1796213819964
+  },
+  {
+   "id": "1796213973138-00db6a23",
+   "name": "Chandelier",
+   "note": "Avoid being struck by the chandeliers, after the last chandelier has fallen stairs will appear",
+   "x": 23,
+   "y": 3,
+   "z": 70,
+   "created": 1796213973138
+  },
+  {
+   "id": "1796214008554-dce9202a",
+   "name": "Open Boss Gates",
+   "note": "Kill the two elites that guard the boss room to open the gates",
+   "x": 425,
+   "y": 49,
+   "z": 113,
+   "created": 1796214008554
+  },
+  {
+   "id": "1796214056983-5cb80c62",
+   "name": "Phase 1",
+   "note": "Lady Rihker will spawn mobs as you fight her, when she reaches 60% she will go into phase 2",
+   "x": 471,
+   "y": 21,
+   "z": 110,
+   "created": 1796214056983
+  },
+  {
+   "id": "1796214082801-7c4579b7",
+   "name": "Phase 2",
+   "note": "Avoid the circling flames and kill the 4 blazes as they spawn",
+   "x": 471,
+   "y": 22,
+   "z": 113,
+   "created": 1796214082801
+  },
+  {
+   "id": "1796214133069-fc0fb9d9",
+   "name": "Phase 3",
+   "note": "Lady Rihker will spawn mobs as you fight her until she dies",
+   "x": 471,
+   "y": 21,
+   "z": 116,
+   "created": 1796214133069
+  }
+ ],
+ "deleted": []
+}

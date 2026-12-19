@@ -1,0 +1,20 @@
+{
+ "world": "avalon-city",
+ "npcs": [
+  {"name":"Maleck","role":"Guild NPC","x":-1296.5,"y":187.0,"z":-3403.5,"subRegion":"Avalon City (Safe Zone)"},
+  {"name":"Merchant","role":"Vendor","x":-1304.5,"y":193.0,"z":-3380.5,"subRegion":"Avalon City (Safe Zone)"},
+  {
+   "name": "Dungeoneer",
+   "role": "Vendor",
+   "x": -1304.5,
+   "y": 193.0,
+   "z": -3383.5,
+   "subRegion": "Avalon City (Safe Zone)"
+  },
+  {"name":"Banker","role":"NPC","x":-1295.5,"y":193.0,"z":-3371.5},
+  {"name":"Blacksmith","role":"NPC","x":-1269.5,"y":193.0,"z":-3425.5},
+  {"name":"Dolan the Dwarf","role":"NPC","x":-1255.5,"y":193.0,"z":-3421.5},
+  {"name":"Innkeeper","role":"NPC","x":-1271.5,"y":193.0,"z":-3373.5},
+  {"name":"Skill Trainer","role":"NPC","x":-1257.5,"y":193.0,"z":-3350.5}
+ ]
+}

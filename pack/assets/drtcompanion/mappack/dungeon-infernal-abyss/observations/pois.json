@@ -1,0 +1,87 @@
+{
+ "version": 2,
+ "pois": [
+  {
+   "id": "1796221620229-0c20b7bc",
+   "name": "Doorkey 1",
+   "note": "Kill the Annihilator to obtain Doorkey 1",
+   "x": -208,
+   "y": 116,
+   "z": 691,
+   "created": 1796221620229
+  },
+  {
+   "id": "1796221637209-dff77f56",
+   "name": "Doorkey 2",
+   "note": "Kill the Devastator to obtain Doorkey 1",
+   "x": 75,
+   "y": 116,
+   "z": 638,
+   "created": 1796221637209
+  },
+  {
+   "id": "1796221668690-21ac25fb",
+   "name": "Door 1",
+   "note": "Use doorkey 1 to open the door",
+   "x": 4,
+   "y": 120,
+   "z": 754,
+   "created": 1796221668690
+  },
+  {
+   "id": "1796221682686-5a226bcd",
+   "name": "Door 2",
+   "note": "Use doorkey 2 to open the door",
+   "x": -74,
+   "y": 116,
+   "z": 752,
+   "created": 1796221682686
+  },
+  {
+   "id": "1796221797778-b68b6ecb",
+   "name": "Heart of Ice",
+   "note": "Kill the Abyssal Ice Lord to obtain the Heart of Ice",
+   "x": 0,
+   "y": 129,
+   "z": 696,
+   "created": 1796221797778
+  },
+  {
+   "id": "1796221821046-a4a8a984",
+   "name": "Abyssal Fire Lord",
+   "note": "Kill the Abyssal Fire Lord to obtain the Heart of Fire",
+   "x": -111,
+   "y": 129,
+   "z": 697,
+   "created": 1796221821046
+  },
+  {
+   "id": "1796222293666-ff86056a",
+   "name": "Pre-Boss Phase",
+   "note": "You enter the room with minions and Abyssal Lord Guards which scale based on how many players are in the party with a minimum of 2 for 1 and 2 players. After the Abyssal Lord Guards die Dayner jumps off his ghast",
+   "x": -62,
+   "y": 0,
+   "z": 660,
+   "created": 1796222293666
+  },
+  {
+   "id": "1796222349786-9a77d2ea",
+   "name": "Dayner Phase",
+   "note": "The boss leaves lava where he walks and spawns swaths of slimes as the fight goes on, when he reaches 10% health he becomes enraged dealing 50% more damage",
+   "x": -49,
+   "y": 0,
+   "z": 660,
+   "created": 1796222349786
+  },
+  {
+   "id": "1796290643708-05b22e87",
+   "name": "Heart of Ice and Fire",
+   "note": "Place the heart of ice and fire into the hoppers to start the last boss encounter",
+   "x": -55,
+   "y": 0,
+   "z": 660,
+   "created": 1796290643708
+  }
+ ],
+ "deleted": []
+}
