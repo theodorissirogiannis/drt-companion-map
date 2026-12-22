@@ -289,5 +289,5 @@
    "bounds": {"minRx":5,"minRz":5,"maxRx":6,"maxRz":6,"minX":2560,"minZ":2560,"maxX":3583,"maxZ":3583}
   }
  },
- "packVersion": "0.1.0"
+ "packVersion": "0.1.1"
 }
